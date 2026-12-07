@@ -1,4 +1,4 @@
-# 🔐 Configure Secure Shell (SSH)
+# Configure Secure Shell (SSH)
 
 
 ## 🎯 Objectives
@@ -9,7 +9,7 @@
 
 ---
 
-## 🌐 Network Topology
+## Network Topology
 
 The topology consists of one Cisco switch (S1) connected to a PC (PC1), which is used to configure and verify remote management access.
 
@@ -28,7 +28,7 @@ The topology consists of one Cisco switch (S1) connected to a PC (PC1), which is
 
 ---
 
-# 🛠️ Lab Walkthrough & Verification
+#  Lab Walkthrough & Verification
 
 ## 🔹 Part 1: Secure Passwords
 
