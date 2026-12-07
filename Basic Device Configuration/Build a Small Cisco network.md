@@ -98,4 +98,3 @@ Verified bidirectional connectivity from S1's CLI to both `PC1` (`192.168.1.1`) 
 
 All end devices and switches are properly configured and communicating across the local network.
 
-* 📂 **Packet Tracer File:** [Download Lab Activity (.pkt)](./implement-basic-connectivity.pkt) *(replace with your actual `.pkt` filename)*
