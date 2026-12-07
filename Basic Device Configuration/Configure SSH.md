@@ -159,14 +159,3 @@ S1# copy running-config startup-config
 ---
 
 
-## 📂 Lab Files
-
-**Cisco Packet Tracer Activity:**
-
-- [📥 Download Configure SSH Lab (.pkt)](./configure-ssh.pkt)
-
-> **Note:** Replace `configure-ssh.pkt` with the actual Packet Tracer filename if it is different.
-
----
-
-
