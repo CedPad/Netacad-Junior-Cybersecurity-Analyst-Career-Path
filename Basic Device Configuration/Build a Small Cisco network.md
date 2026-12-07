@@ -39,11 +39,13 @@ Step 2: Configure S2
 
 Similar to step 1 I have configured the IP address and Subnet Mask of **S2** -- `192.168.1.254 255.255.255.0`
 
-
+<img width="658" height="89" alt="image" src="https://github.com/user-attachments/assets/12e8cf53-0dcb-4d7d-b44e-fe1e96acf007" />
 
 Part 2: Configure the PCs
 
 Step 1: Configure both PCs with IP addresses
+
+<img width="1134" height="320" alt="image" src="https://github.com/user-attachments/assets/7efaf655-aa69-442b-b146-03983e2037b5" />
 
 Step 2: Test connectivity from the PCs
 
@@ -53,11 +55,15 @@ Using the `ping` command and the IP address for S1.
 ping 192.168.1.253
 ```
 
+<img width="450" height="250" alt="image" src="https://github.com/user-attachments/assets/39460eb0-1300-49cf-9ea3-446d18cf286d" />
 
+From S1 to PC 1 and PC 2
 
+<img width="661" height="221" alt="image" src="https://github.com/user-attachments/assets/7712673a-2e6d-4558-98f0-ce5409be9932" />
 
+I have connected the PCs and Switches successfully
 
-
+Check the file here: 
 
 
 
