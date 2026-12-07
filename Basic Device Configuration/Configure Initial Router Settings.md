@@ -26,7 +26,7 @@ To establish connection choose `RS 232` from **PCA** and `Console` from **R1**.
 
 Step 2: Enter privileged mode and examine the current configuration.
 
-Enter the command ````sh running-config````.
+Enter the command ```sh running-config```.
 
 Q1. What is the router's hostname?
 
