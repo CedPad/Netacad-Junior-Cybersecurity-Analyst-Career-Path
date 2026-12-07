@@ -36,9 +36,9 @@ Answer: The hostname is Router
 
 Q2. How many Fast Ethernet interface does the Router have?
 
-``` 
+`` 
 Answer: The router has no Fast Ethernet Interface
-```
+``
 
 Q3. How many Gigabit Ethernet interface does the Router have?
 
