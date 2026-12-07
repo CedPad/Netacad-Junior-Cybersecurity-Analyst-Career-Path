@@ -1,72 +1,111 @@
 # Implement Basic Connectivity
 
-Objectives
-Part 1: Perform a Basic Configuration on S1 and S2
-Part 2: Configure the PCs
-Part 3: Configure the Switch Management Interface
+A Cisco Packet Tracer lab demonstrating basic switch configuration, Switch Virtual Interface (SVI) management setup, end-device IP addressing, and end-to-end network connectivity verification.
 
-Addressing Table
+## Objectives
 
-|Device | Interface | Ip Address | Subnet Mask |
-| --- | --- |--- | --- |
-| S1 | VLAN 1| 192.168.1.253 | 255.255.255.0 |
-| S2 | VLAN 2 | 192.168.1.254 | 255.255.255.0 |
-|PC 1 | NIC | 192.168.1.1 | 255.255.255.0 |
-|PC 2 | NIC | 192.168.1.2 | 255.255.255.0 |
+* **Part 1:** Perform a basic configuration on switches S1 and S2
+* **Part 2:** Configure IP addressing on PC1 and PC2
+* **Part 3:** Configure and verify the switch management interfaces (SVIs)
 
-Topology
+---
 
-<img width="274" height="231" alt="image" src="https://github.com/user-attachments/assets/cc6b509d-3929-41c1-bf2d-5c47bf046fd7" />
+## Addressing Table
 
-Instructions
+| Device | Interface | IP Address | Subnet Mask |
+| :--- | :--- | :--- | :--- |
+| **S1** | VLAN 1 | `192.168.1.253` | `255.255.255.0` |
+| **S2** | VLAN 1 | `192.168.1.254` | `255.255.255.0` |
+| **PC1** | NIC | `192.168.1.1` | `255.255.255.0` |
+| **PC2** | NIC | `192.168.1.2` | `255.255.255.0` |
 
-Part 1: Perform Switch Virtual Interface (SVI) Configuration on S1 and S2
+---
 
-Q1. Why does a `switch` need an IP address
-A `network switch` **does not need an Ip address to forward normal network traffic**-- it only needs an IP address for **remote management, monitoring, and Layer 3 routing**
+## Network Topology
 
-Step 1: Configure S1 with a hostname (S1)
+<img width="274" height="231" alt="Network Topology" src="https://github.com/user-attachments/assets/cc6b509d-3929-41c1-bf2d-5c47bf046fd7" />
 
-I  have configured the IP address and Subnet Mask of **S1**--`192.168.1.253 and 255.255.255.0`
+---
 
-From the `Privilege EXEC Mode` use the command `sh ip int brief` to confirm the configuration
+## Lab Walkthrough & Verification
 
-<img width="664" height="473" alt="image" src="https://github.com/user-attachments/assets/88fad1ff-1b80-427f-96a6-e355670aa03c" />
+### Part 1: Perform Switch Virtual Interface (SVI) Configuration on S1 and S2
 
-Note: Save the configuration file to NVRAM. Enter `copy running-config startup-config` command to save the configuration.
+> **Q1. Why does a switch need an IP address?**  
+> A Layer 2 network switch **does not need an IP address to forward normal network traffic**—it only requires an IP address for **remote management** (SSH/Telnet), **network monitoring** (SNMP/Syslog), and **Layer 3 routing**.
 
-Step 2: Configure S2
+#### Step 1: Configure S1
 
-Similar to step 1 I have configured the IP address and Subnet Mask of **S2** -- `192.168.1.254 255.255.255.0`
+Configured the hostname (`S1`) and assigned the management IP address (`192.168.1.253/24`) to `VLAN 1`:
 
-<img width="658" height="89" alt="image" src="https://github.com/user-attachments/assets/12e8cf53-0dcb-4d7d-b44e-fe1e96acf007" />
+```ios
+Switch> enable
+Switch# configure terminal
+Switch(config)# hostname S1
+S1(config)# interface vlan 1
+S1(config-if)# ip address 192.168.1.253 255.255.255.0
+S1(config-if)# no shutdown
+S1(config-if)# exit
+S1# copy running-config startup-config
+```
 
-Part 2: Configure the PCs
+Verified the interface status from Privileged EXEC mode using `show ip interface brief`:
 
-Step 1: Configure both PCs with IP addresses
+<img width="664" height="473" alt="S1 show ip interface brief" src="https://github.com/user-attachments/assets/88fad1ff-1b80-427f-96a6-e355670aa03c" />
 
-<img width="1134" height="320" alt="image" src="https://github.com/user-attachments/assets/7efaf655-aa69-442b-b146-03983e2037b5" />
+#### Step 2: Configure S2
 
-Step 2: Test connectivity from the PCs
+Configured the hostname (`S2`), assigned the management IP address (`192.168.1.254/24`) to `VLAN 1`, and saved the running configuration to NVRAM:
 
-Using the `ping` command and the IP address for S1.
+```ios
+Switch> enable
+Switch# configure terminal
+Switch(config)# hostname S2
+S2(config)# interface vlan 1
+S2(config-if)# ip address 192.168.1.254 255.255.255.0
+S2(config-if)# no shutdown
+S2(config-if)# exit
+S2# copy running-config startup-config
+```
 
-```ping
+Verified the `VLAN 1` interface status on S2:
+
+<img width="658" height="89" alt="S2 show ip interface brief" src="https://github.com/user-attachments/assets/12e8cf53-0dcb-4d7d-b44e-fe1e96acf007" />
+
+---
+
+### Part 2: Configure the PCs
+
+#### Step 1: Assign Static IP Addresses to PC1 and PC2
+
+Configured static IPv4 addresses and subnet masks on both end devices via the **Desktop > IP Configuration** tab:
+
+<img width="1134" height="320" alt="PC1 and PC2 IP Configuration" src="https://github.com/user-attachments/assets/7efaf655-aa69-442b-b146-03983e2037b5" />
+
+---
+
+### Part 3: Test and Verify Connectivity
+
+#### Step 1: Ping S1 from PC1
+
+Tested connectivity from the PC command prompt to S1's management IP address:
+
+```bash
 ping 192.168.1.253
 ```
 
-<img width="450" height="250" alt="image" src="https://github.com/user-attachments/assets/39460eb0-1300-49cf-9ea3-446d18cf286d" />
+<img width="450" height="250" alt="Ping from PC to S1" src="https://github.com/user-attachments/assets/39460eb0-1300-49cf-9ea3-446d18cf286d" />
 
-From S1 to PC 1 and PC 2
+#### Step 2: Ping PC1 and PC2 from S1
 
-<img width="661" height="221" alt="image" src="https://github.com/user-attachments/assets/7712673a-2e6d-4558-98f0-ce5409be9932" />
+Verified bidirectional connectivity from S1's CLI to both `PC1` (`192.168.1.1`) and `PC2` (`192.168.1.2`):
 
-I have connected the PCs and Switches successfully
+<img width="661" height="221" alt="Ping from S1 to PC1 and PC2" src="https://github.com/user-attachments/assets/7712673a-2e6d-4558-98f0-ce5409be9932" />
 
-Check the file here: 
+---
 
+## Summary & Lab Files
 
+All end devices and switches are properly configured and communicating across the local network.
 
-
-
-
+* 📂 **Packet Tracer File:** [Download Lab Activity (.pkt)](./implement-basic-connectivity.pkt) *(replace with your actual `.pkt` filename)*
