@@ -36,7 +36,7 @@ A Cisco Packet Tracer lab demonstrating basic switch configuration, Switch Virtu
 
 #### Step 1: Configure S1
 
-Configured the hostname (`S1`) and assigned the management IP address (`192.168.1.253/24`) to `VLAN 1`:
+I have configured the hostname (`S1`) and assigned the management IP address (`192.168.1.253/24`) to `VLAN 1`:
 
 ```ios
 Switch> enable
@@ -49,7 +49,7 @@ S1(config-if)# exit
 S1# copy running-config startup-config
 ```
 
-Verified the interface status from Privileged EXEC mode using `show ip interface brief`:
+Then verified the interface status from Privileged EXEC mode using `show ip interface brief`:
 
 <img width="664" height="473" alt="S1 show ip interface brief" src="https://github.com/user-attachments/assets/88fad1ff-1b80-427f-96a6-e355670aa03c" />
 
@@ -57,16 +57,6 @@ Verified the interface status from Privileged EXEC mode using `show ip interface
 
 Configured the hostname (`S2`), assigned the management IP address (`192.168.1.254/24`) to `VLAN 1`, and saved the running configuration to NVRAM:
 
-```ios
-Switch> enable
-Switch# configure terminal
-Switch(config)# hostname S2
-S2(config)# interface vlan 1
-S2(config-if)# ip address 192.168.1.254 255.255.255.0
-S2(config-if)# no shutdown
-S2(config-if)# exit
-S2# copy running-config startup-config
-```
 
 Verified the `VLAN 1` interface status on S2:
 
