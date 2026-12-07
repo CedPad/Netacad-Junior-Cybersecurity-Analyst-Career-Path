@@ -45,7 +45,13 @@ Part 2: Configure the PCs
 
 Step 1: Configure both PCs with IP addresses
 
+Step 2: Test connectivity from the PCs
 
+Using the `ping` command and the IP address for S1.
+
+```ping
+ping 192.168.1.253
+```
 
 
 
