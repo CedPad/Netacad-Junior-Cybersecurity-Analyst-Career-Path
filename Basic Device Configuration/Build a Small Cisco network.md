@@ -99,10 +99,6 @@ Verified bidirectional connectivity from S1's CLI to both `PC1` (`192.168.1.1`) 
 
 All end devices and switches are properly configured and communicating across the local network.
 
-## 📂 Activity Files
-
-Download the Packet Tracer activity file below:
-
 ## 📂 Activity File
 
 Download the Cisco Packet Tracer activity file:
