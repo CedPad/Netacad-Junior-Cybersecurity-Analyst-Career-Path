@@ -103,4 +103,4 @@ All end devices and switches are properly configured and communicating across th
 
 Download the Packet Tracer activity file below:
 
-- 📥 [Implement Basic Connectivity.pka](Basic%20Device%20Configuration/Documents/Implement%20Basic%20Connectivity.pka)
+- 📥 [Implement Basic Connectivity.pka](Basic-Device-Configuration/Documents/Implement-Basic-Connectivity.pka)
