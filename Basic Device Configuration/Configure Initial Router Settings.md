@@ -122,3 +122,10 @@ copy startup-config flash
 The following image shows the process of copying the startup configuration file to flash storage.
 
 <img width="640" height="394" alt="Saving Startup Configuration to Flash" src="https://github.com/user-attachments/assets/187d9ef7-fe5b-48d8-84d3-db78070a21f5" />
+
+
+## 📂 Activity File
+
+Download the Cisco Packet Tracer activity file:
+
+- 📥 [Download Configure Initial Router Settings.pka](https://github.com/CedPad/Netacad-Junior-Cybersecurity-Analyst-Career-Path/blob/main/Basic%20Device%20Configuration/Documents/Configure%20Initial%20Router%20Settings.pka)
