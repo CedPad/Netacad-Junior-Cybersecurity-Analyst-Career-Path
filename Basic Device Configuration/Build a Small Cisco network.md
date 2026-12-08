@@ -103,4 +103,8 @@ All end devices and switches are properly configured and communicating across th
 
 Download the Packet Tracer activity file below:
 
-- 📥 [Implement Basic Connectivity.pka](Documents/Implement-Basic-Connectivity.pka)
+## 📂 Activity File
+
+Download the Cisco Packet Tracer activity file:
+
+- 📥 [Download Implement Basic Connectivity.pka](https://github.com/CedPad/Netacad-Junior-Cybersecurity-Analyst-Career-Path/raw/refs/heads/main/Basic%20Device%20Configuration/Documents/Implement%20Basic%20Connectivity.pka)
