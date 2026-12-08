@@ -128,4 +128,4 @@ The following image shows the process of copying the startup configuration file 
 
 Download the Cisco Packet Tracer activity file:
 
-- 📥 [Download Configure Initial Router Settings.pka](https://github.com/CedPad/Netacad-Junior-Cybersecurity-Analyst-Career-Path/blob/main/Basic%20Device%20Configuration/Documents/Configure%20Initial%20Router%20Settings.pka)
+- 📥 [Download Configure Initial Router Settings.pka](https://raw.githubusercontent.com/CedPad/Netacad-Junior-Cybersecurity-Analyst-Career-Path/main/Basic%20Device%20Configuration/Documents/Configure%20Initial%20Router%20Settings.pka)
