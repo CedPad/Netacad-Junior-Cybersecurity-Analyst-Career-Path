@@ -92,9 +92,15 @@ Verified bidirectional connectivity from S1's CLI to both `PC1` (`192.168.1.1`) 
 
 <img width="661" height="221" alt="Ping from S1 to PC1 and PC2" src="https://github.com/user-attachments/assets/7712673a-2e6d-4558-98f0-ce5409be9932" />
 
+
 ---
 
 ## Summary & Lab Files
 
 All end devices and switches are properly configured and communicating across the local network.
 
+## 📂 Activity Files
+
+Download the Packet Tracer activity file below:
+
+- 📥 [Implement Basic Connectivity.pka](Basic%20Device%20Configuration/Documents/Implement%20Basic%20Connectivity.pka)
