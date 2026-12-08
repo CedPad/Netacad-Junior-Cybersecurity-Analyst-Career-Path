@@ -162,4 +162,4 @@ S1# copy running-config startup-config
 
 Download the Cisco Packet Tracer activity file:
 
-- 📥 [Download Configure SSH.pka](https://github.com/CedPad/Netacad-Junior-Cybersecurity-Analyst-Career-Path/main/Basic%20Device%20Configuration/Documents/Configure%20SSH.pka)
+- 📥 [Download Configure SSH.pka](https://raw.githubusercontent.com/CedPad/Netacad-Junior-Cybersecurity-Analyst-Career-Path/main/Basic%20Device%20Configuration/Documents/Configure%20SSH.pka)
