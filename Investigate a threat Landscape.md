@@ -90,7 +90,7 @@ My recommendation is to set to WPA 2 personal, Encryption to AES and set a stron
 
 Part 2: Investigate a Phishing Malware Vulnerability
 
-Step 1: Pose as a threat actor and create a phishing email.
+Step 1: Pose as a threat actor and create a phishing email. (Adversary POV)
 
 Scenario: Navigated to the Cafe network. I have compose a phishing email where I would persuade users to direct them to a link `pix.example.com`.
 
@@ -102,3 +102,16 @@ I have send the phishing email from the following;
 <p align="center">
   <img width="600" alt="image" src="https://github.com/user-attachments/assets/3d3a0f3f-cb65-44e4-802f-aca34c7d66f4" />
 <p/>
+
+Step 2: Open the emails received from the threat actor. (Victim POV)
+
+Scenario: I navigated to the **Branch Office** choose the device `Laptop BR-1` to check my email.
+
+<p align="center">
+  <img width="600"  alt="image" src="https://github.com/user-attachments/assets/b052aa59-0c63-4bb4-ba0a-4b864eef92d2" />
+<p/>
+
+
+
+
+
