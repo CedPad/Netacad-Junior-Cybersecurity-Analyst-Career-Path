@@ -22,6 +22,7 @@
 
 🔹 Part 3: Investigate a Wireless Network and DNS Vulnerability
 
+---
 
 <details>
   <summary><strong>🔎 Part 1: Investigate a Network Configuration Vulnerability</strong></summary>
